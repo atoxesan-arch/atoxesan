@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Aduloju Taiwo — Senior Software Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">AT</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#skills" onclick="closeMobile()">Skills</a>
+      <a href="#experience" onclick="closeMobile()">Experience</a>
+      <a href="#projects" onclick="closeMobile()">Projects</a>
+      <a href="#contact" onclick="closeMobile()">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Available for new opportunities</div>
+      <h1 class="hero-name">Aduloju<br><span>Taiwo</span></h1>
+      <p class="hero-title">Senior Software Engineer &nbsp;·&nbsp; Full-Stack &nbsp;·&nbsp; AI & Automation</p>
+      <p class="hero-sub">Building scalable backend systems, distributed architectures, and AI-powered solutions — from Atlassian to Google.</p>
+      <div class="hero-actions">
+        <a href="#experience" class="btn-primary">View My Work</a>
+        <a href="mailto:taiwoaduloju63@gmail.com" class="btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Years Experience</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Tech Stacks</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">2</span><span class="stat-label">FAANG Companies</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <p class="section-label">About Me</p>
+          <h2>Engineering at the intersection of scale & intelligence</h2>
+          <p class="about-body">Senior Software Engineer with deep expertise in building scalable backend services, full-stack applications, distributed systems, and AI-powered automation solutions. Strong command of Java, Python, Go, TypeScript, React, Spring Boot, and cloud-native architectures.</p>
+          <p class="about-body">Experienced designing microservices, REST APIs, event-driven systems, LLM-powered applications, RAG pipelines, and AI agents. Skilled in optimizing database performance, integrating third-party platforms, and collaborating across multidisciplinary engineering teams.</p>
+          <div class="about-tags">
+            <span>Microservices</span><span>RAG Pipelines</span><span>LLM Applications</span><span>Cloud-Native</span><span>Event-Driven</span>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="about-card">
+            <div class="about-card-row">
+              <div class="about-card-item">
+                <span class="card-icon">📍</span>
+                <div>
+                  <p class="card-label">Location</p>
+                  <p class="card-val">Ikeja, Lagos, Nigeria</p>
+                </div>
+              </div>
+              <div class="about-card-item">
+                <span class="card-icon">💼</span>
+                <div>
+                  <p class="card-label">Status</p>
+                  <p class="card-val">Open to Work</p>
+                </div>
+              </div>
+            </div>
+            <div class="about-card-row">
+              <div class="about-card-item">
+                <span class="card-icon">🎓</span>
+                <div>
+                  <p class="card-label">Focus</p>
+                  <p class="card-val">Backend & AI Engineering</p>
+                </div>
+              </div>
+              <div class="about-card-item">
+                <span class="card-icon">🚀</span>
+                <div>
+                  <p class="card-label">Recent</p>
+                  <p class="card-val">Atlassian · Google</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <p class="section-label center">Technical Skills</p>
+      <h2 class="center">What I work with</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">🧠</div>
+          <h3>Languages</h3>
+          <div class="skill-pills">
+            <span>Java</span><span>Python</span><span>Go</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚛️</div>
+          <h3>Frontend</h3>
+          <div class="skill-pills">
+            <span>React</span><span>Next.js</span><span>Redux</span><span>Angular</span><span>Tailwind CSS</span><span>D3.js</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend</h3>
+          <div class="skill-pills">
+            <span>Spring Boot</span><span>Node.js</span><span>FastAPI</span><span>REST APIs</span><span>GraphQL</span><span>gRPC</span><span>RabbitMQ</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🤖</div>
+          <h3>AI & ML</h3>
+          <div class="skill-pills">
+            <span>LLMs</span><span>RAG</span><span>AI Agents</span><span>LangChain</span><span>OpenAI API</span><span>Amazon Bedrock</span><span>Vector DBs</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3>Databases</h3>
+          <div class="skill-pills">
+            <span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Cassandra</span><span>Redis</span><span>BigQuery</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">☁️</div>
+          <h3>Cloud & DevOps</h3>
+          <div class="skill-pills">
+            <span>AWS</span><span>GCP</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <p class="section-label center">Career</p>
+      <h2 class="center">Professional Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-header">
+              <div>
+                <h3>Senior Software Engineer</h3>
+                <p class="tl-company">Atlassian</p>
+              </div>
+              <span class="tl-date">Apr 2021 – Present</span>
+            </div>
+            <ul class="tl-list">
+              <li>Developed and maintained core Jira workflow and issue-management services using Java and Spring, supporting complex enterprise workflows, permission models, and issue histories.</li>
+              <li>Refactored backend components during Jira's transition to Atlassian Cloud, decomposing monolithic functionality into independently deployable microservices.</li>
+              <li>Designed and extended REST APIs for Jira and Atlassian Marketplace integrations, implementing authentication, request validation, and backward-compatible API contracts.</li>
+              <li>Built event-driven notification and webhook services in Java to process real-time issue updates and support reliable downstream integrations.</li>
+              <li>Optimized SQL queries, database schemas, indexing, and sharding strategies for high-volume issue and workflow data.</li>
+              <li>Implemented unit, integration, and contract tests to improve service reliability across platform integrations.</li>
+            </ul>
+            <div class="tl-tags"><span>Java</span><span>Spring Boot</span><span>Microservices</span><span>REST APIs</span><span>SQL</span><span>Webhooks</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-header">
+              <div>
+                <h3>Software Engineer</h3>
+                <p class="tl-company">Google</p>
+              </div>
+              <span class="tl-date">Jun 2024 – Apr 2025</span>
+            </div>
+            <ul class="tl-list">
+              <li>Developed backend software for an autonomous drone delivery platform, building services to support delivery route planning, vehicle telemetry monitoring, and mission coordination.</li>
+              <li>Implemented backend services and internal engineering tools using Java and Python to simulate delivery missions, validate vehicle behavior against safety constraints, and capture flight data.</li>
+            </ul>
+            <div class="tl-tags"><span>Java</span><span>Python</span><span>Distributed Systems</span><span>Telemetry</span><span>Autonomous Systems</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <p class="section-label center">Projects</p>
+      <h2 class="center">Things I've Built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-top">
+            <span class="project-icon">🤖</span>
+            <div class="project-links">
+              <a href="#" title="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3>AI-Powered RAG Pipeline</h3>
+          <p>End-to-end Retrieval-Augmented Generation system using LangChain, OpenAI API, and vector databases. Supports document ingestion, semantic search, and context-aware Q&A at scale.</p>
+          <div class="project-tags"><span>Python</span><span>LangChain</span><span>OpenAI</span><span>Vector DB</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <span class="project-icon">🚁</span>
+            <div class="project-links">
+              <a href="#" title="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3>Drone Telemetry Platform</h3>
+          <p>Backend services for real-time drone telemetry monitoring, delivery route planning, and mission coordination. Built for Google's autonomous drone delivery division.</p>
+          <div class="project-tags"><span>Java</span><span>Python</span><span>GCP</span><span>Event-Driven</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <span class="project-icon">🔗</span>
+            <div class="project-links">
+              <a href="#" title="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3>Jira Microservices Migration</h3>
+          <p>Led decomposition of monolithic Jira backend into cloud-native microservices during Atlassian Cloud migration, improving scalability and independent deployability.</p>
+          <div class="project-tags"><span>Java</span><span>Spring Boot</span><span>Kubernetes</span><span>AWS</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <span class="project-icon">⚡</span>
+            <div class="project-links">
+              <a href="#" title="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3>Event-Driven Notification Engine</h3>
+          <p>Webhook and notification service processing real-time issue updates across Jira, Confluence, and Bitbucket using RabbitMQ and event-driven architecture patterns.</p>
+          <div class="project-tags"><span>Java</span><span>RabbitMQ</span><span>REST APIs</span><span>WebHooks</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <span class="project-icon">📊</span>
+            <div class="project-links">
+              <a href="#" title="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3>AI Agent Automation System</h3>
+          <p>Multi-step AI agent system built with Amazon Bedrock and LangChain for automating complex engineering workflows, with prompt engineering and tool-use capabilities.</p>
+          <div class="project-tags"><span>Python</span><span>Amazon Bedrock</span><span>LangChain</span><span>AI Agents</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <span class="project-icon">🗃️</span>
+            <div class="project-links">
+              <a href="#" title="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3>High-Performance Data Pipeline</h3>
+          <p>Data ingestion and processing pipeline using BigQuery, Cassandra, and Redis, with SQL optimization and sharding strategies handling high-volume enterprise workflow data.</p>
+          <div class="project-tags"><span>BigQuery</span><span>Cassandra</span><span>Redis</span><span>SQL</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <p class="section-label center">Contact</p>
+        <h2 class="center">Let's build something together</h2>
+        <p class="contact-sub">Open to full-time roles, freelance projects, and technical consulting. Based in Lagos — open to remote worldwide.</p>
+        <div class="contact-links">
+          <a href="mailto:taiwoaduloju63@gmail.com" class="contact-btn">
+            <span>✉️</span> taiwoaduloju63@gmail.com
+          </a>
+          <a href="tel:+2348162715465" class="contact-btn">
+            <span>📞</span> +234 816 271 5465
+          </a>
+        </div>
+        <p class="contact-footer">Currently based in Ikeja, Lagos, Nigeria &nbsp;·&nbsp; Available for remote opportunities worldwide</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Aduloju Taiwo &nbsp;·&nbsp; Built with purpose, deployed with precision.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
